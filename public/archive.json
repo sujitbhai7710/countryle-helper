@@ -7407,5 +7407,28 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3914100.1598969284!2d166.0364609192144!3d-16.658686989389683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6e89605ec8926013%3A0x348339cfbed0266a!2sVanuatu!5e0!3m2!1sen!2ses!4v1647080721556!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-11-27T23:09:32.215Z"
+  },
+  "2026-11-29": {
+    "gameNumber": 1476,
+    "date": "2026-11-29",
+    "apiDate": "29/11/2026",
+    "country": {
+      "id": 60,
+      "country": "Ethiopia",
+      "continent": "AFRICA",
+      "hemisphere": "North Hemisphere",
+      "population": 117876226,
+      "avgTemperature": 23.04,
+      "surface": 1129304.04,
+      "coordinates": "9.145, 40.489673",
+      "density": 104.38,
+      "PIB": 943.97,
+      "percentOfRenewableE": 88.92,
+      "co2Total": 18360,
+      "coastlineLength": 0,
+      "maxAltitude": 4550,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8067818.834102201!2d36.00348456777149!3d9.121496843384717!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1635d0cedd6cfd2b%3A0x7bf6a67f5348c55a!2sEthiopia!5e0!3m2!1sen!2ses!4v1647079515280!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-11-28T21:59:46.200Z"
   }
 }

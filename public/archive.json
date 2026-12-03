@@ -7499,5 +7499,51 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720137.2468773006!2d-78.21032577028402!3d24.417925087363706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d69a3bb2480f3d%3A0x133eb4836ac779e5!2sThe%20Bahamas!5e0!3m2!1sen!2ses!4v1647079187862!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-12-02T12:49:02.062Z"
+  },
+  "2026-12-03": {
+    "gameNumber": 1480,
+    "date": "2026-12-03",
+    "apiDate": "03/12/2026",
+    "country": {
+      "id": 94,
+      "country": "Kenya",
+      "continent": "AFRICA",
+      "hemisphere": "North Hemisphere",
+      "population": 54985702,
+      "avgTemperature": 25.09,
+      "surface": 569140,
+      "coordinates": "-0.023559, 37.906193",
+      "density": 96.61,
+      "PIB": 2006.83,
+      "percentOfRenewableE": 68.08,
+      "co2Total": 22280,
+      "coastlineLength": 536,
+      "maxAltitude": 5199,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8171118.372142291!2d33.412002553459104!3d0.15408475978406672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182780d08350900f%3A0x403b0eb0a1976dd9!2sKenya!5e0!3m2!1sen!2ses!4v1647079765032!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-03T16:59:05.877Z"
+  },
+  "2026-12-04": {
+    "gameNumber": 1481,
+    "date": "2026-12-04",
+    "apiDate": "04/12/2026",
+    "country": {
+      "id": 111,
+      "country": "Malawi",
+      "continent": "AFRICA",
+      "hemisphere": "South Hemisphere",
+      "population": 19647681,
+      "avgTemperature": 22.51,
+      "surface": 94280,
+      "coordinates": "-13.5, 34.0",
+      "density": 208.4,
+      "PIB": 642.66,
+      "percentOfRenewableE": 73.02,
+      "co2Total": 1450,
+      "coastlineLength": 0,
+      "maxAltitude": 3002,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976999.629905863!2d32.0515860135482!3d-13.238573005630037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18d85bdd9313c0d7%3A0x44a32e1729668543!2sMalawi!5e0!3m2!1sen!2ses!4v1647079890990!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-03T16:59:07.878Z"
   }
 }

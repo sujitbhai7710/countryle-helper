@@ -7614,5 +7614,28 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3492421.038619641!2d34.879316978883445!3d31.260396319158513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15006f476664de99%3A0x8d285b0751264e99!2sJordan!5e0!3m2!1sen!2ses!4v1647079750387!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-12-06T22:12:37.818Z"
+  },
+  "2026-12-08": {
+    "gameNumber": 1485,
+    "date": "2026-12-08",
+    "apiDate": "08/12/2026",
+    "country": {
+      "id": 196,
+      "country": "Zimbabwe",
+      "continent": "AFRICA",
+      "hemisphere": "South Hemisphere",
+      "population": 15092171,
+      "avgTemperature": 21.83,
+      "surface": 386850,
+      "coordinates": "-19.17951, 29.94505",
+      "density": 39.01,
+      "PIB": 1737.17,
+      "percentOfRenewableE": 81.5,
+      "co2Total": 11760,
+      "coastlineLength": 0,
+      "maxAltitude": 2592,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3862937.741411282!2d26.9089988765847!3d-19.002081706859038!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1931a4e706b17161%3A0xa1c0385fc5cbbfee!2sZimbabwe!5e0!3m2!1sen!2ses!4v1647080766102!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-08T03:57:10.229Z"
   }
 }

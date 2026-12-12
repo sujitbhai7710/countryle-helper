@@ -7706,5 +7706,28 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7455625.5004867995!2d40.58087753419506!3d24.15622198243252!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15e7b33fe7952a41%3A0x5960504bc21ab69b!2sSaudi%20Arabia!5e0!3m2!1sen!2ses!4v1647079127994!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-12-11T07:25:16.635Z"
+  },
+  "2026-12-12": {
+    "gameNumber": 1489,
+    "date": "2026-12-12",
+    "apiDate": "12/12/2026",
+    "country": {
+      "id": 118,
+      "country": "Mexico",
+      "continent": "AMERICA",
+      "hemisphere": "North Hemisphere",
+      "population": 130262220,
+      "avgTemperature": 21.31,
+      "surface": 1943950,
+      "coordinates": "22.22028, -102.02066",
+      "density": 67.01,
+      "PIB": 9926.42,
+      "percentOfRenewableE": 10.34,
+      "co2Total": 449269.99,
+      "coastlineLength": 9330,
+      "maxAltitude": 5636,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15010190.537268825!2d-111.6393800465104!3d23.294077831688334!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x84043a3b88685353%3A0xed64b4be6b099811!2sMexico!5e0!3m2!1sen!2ses!4v1647079943278!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-12T07:21:19.137Z"
   }
 }

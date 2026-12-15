@@ -7775,5 +7775,28 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7745098.068610952!2d31.311552239904657!3d-18.583676735176674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18d4aceae6fd4ac5%3A0x12bbbfb9ae16a115!2sMozambique!5e0!3m2!1sen!2ses!4v1647079980529!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-12-14T05:23:56.015Z"
+  },
+  "2026-12-15": {
+    "gameNumber": 1492,
+    "date": "2026-12-15",
+    "apiDate": "15/12/2026",
+    "country": {
+      "id": 200,
+      "country": "North Korea",
+      "continent": "ASIA",
+      "hemisphere": "North Hemisphere",
+      "population": 25887045,
+      "avgTemperature": 6.19,
+      "surface": 120540,
+      "coordinates": "40.339852, 127.510093",
+      "density": 212.93,
+      "PIB": 683,
+      "percentOfRenewableE": 11.31,
+      "co2Total": 56040,
+      "coastlineLength": 2495,
+      "maxAltitude": 2744,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3116918.3312867642!2d125.18124876012453!3d40.278736594930216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357e02dae64f4337%3A0x3a0b871c3e1d861c!2sNorth%20Korea!5e0!3m2!1sen!2ses!4v1647080795839!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-15T11:47:43.405Z"
   }
 }

@@ -7798,5 +7798,74 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3116918.3312867642!2d125.18124876012453!3d40.278736594930216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357e02dae64f4337%3A0x3a0b871c3e1d861c!2sNorth%20Korea!5e0!3m2!1sen!2ses!4v1647080795839!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-12-15T11:47:43.405Z"
+  },
+  "2026-12-16": {
+    "gameNumber": 1493,
+    "date": "2026-12-16",
+    "apiDate": "16/12/2026",
+    "country": {
+      "id": 142,
+      "country": "Portugal",
+      "continent": "EUROPE",
+      "hemisphere": "North Hemisphere",
+      "population": 10299423,
+      "avgTemperature": 15.62,
+      "surface": 91605.6,
+      "coordinates": "39.399872, -8.224454",
+      "density": 112.43,
+      "PIB": 24262.18,
+      "percentOfRenewableE": 28.19,
+      "co2Total": 44640,
+      "coastlineLength": 1793,
+      "maxAltitude": 2351,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6513980.472373267!2d-23.31638887096909!3d37.13713338356952!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xb32242dbf4226d5%3A0x2ab84b091c4ef041!2sPortugal!5e0!3m2!1sen!2ses!4v1647080121836!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-17T19:29:42.132Z"
+  },
+  "2026-12-17": {
+    "gameNumber": 1494,
+    "date": "2026-12-17",
+    "apiDate": "17/12/2026",
+    "country": {
+      "id": 168,
+      "country": "South Africa",
+      "continent": "AFRICA",
+      "hemisphere": "South Hemisphere",
+      "population": 60041996,
+      "avgTemperature": 18.28,
+      "surface": 1213090,
+      "coordinates": "-29.0, 24.0",
+      "density": 49.5,
+      "PIB": 6994.21,
+      "percentOfRenewableE": 10.5,
+      "co2Total": 439640.01,
+      "coastlineLength": 2798,
+      "maxAltitude": 3450,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13500753.055318115!2d18.254588433439572!3d-34.29744702312605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1c34a689d9ee1251%3A0xe85d630c1fa4e8a0!2sSouth%20Africa!5e0!3m2!1sen!2ses!4v1647080556890!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-17T19:29:44.055Z"
+  },
+  "2026-12-18": {
+    "gameNumber": 1495,
+    "date": "2026-12-18",
+    "apiDate": "18/12/2026",
+    "country": {
+      "id": 189,
+      "country": "Uzbekistan",
+      "continent": "ASIA",
+      "hemisphere": "North Hemisphere",
+      "population": 34915100,
+      "avgTemperature": 13.34,
+      "surface": 440591,
+      "coordinates": "41.377491, 64.585262",
+      "density": 79.25,
+      "PIB": 1983.06,
+      "percentOfRenewableE": 1.57,
+      "co2Total": 116710,
+      "coastlineLength": 0,
+      "maxAltitude": 4643,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6139263.794998224!2d60.08558283374456!3d41.29390738728788!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b20a5d676b1%3A0xca0a6dad7e841e20!2sUzbekistan!5e0!3m2!1sen!2ses!4v1647080714165!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-17T19:29:45.952Z"
   }
 }

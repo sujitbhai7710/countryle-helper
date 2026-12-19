@@ -7890,5 +7890,28 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3441879.790716665!2d-58.02788970522463!3d-32.600567049475025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9575073afb5fde09%3A0x4a5596616016524a!2sUruguay!5e0!3m2!1sen!2ses!4v1647080706670!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-12-18T19:26:59.784Z"
+  },
+  "2026-12-20": {
+    "gameNumber": 1497,
+    "date": "2026-12-20",
+    "apiDate": "20/12/2026",
+    "country": {
+      "id": 97,
+      "country": "Kosovo",
+      "continent": "EUROPE",
+      "hemisphere": "North Hemisphere",
+      "population": 1806279,
+      "avgTemperature": 10.22,
+      "surface": 10887,
+      "coordinates": "42.602636, 20.902977",
+      "density": 165.91,
+      "PIB": 4986.58,
+      "percentOfRenewableE": 26.1,
+      "co2Total": 9500,
+      "coastlineLength": 0,
+      "maxAltitude": 2656,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d752311.6022947072!2d20.341669068864736!3d42.56129756272456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13537af354bf7df1%3A0xbfffeedfabc31791!2sKosovo!5e0!3m2!1sen!2ses!4v1647079787142!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-19T18:58:57.959Z"
   }
 }

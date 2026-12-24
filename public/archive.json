@@ -8005,5 +8005,28 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1389112.4783504691!2d18.38396900863668!3d47.15569394740406!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4741837bdf37e4c3%3A0xc4290c1e1010!2sHungary!5e0!3m2!1sen!2ses!4v1647079655078!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-12-23T20:23:17.382Z"
+  },
+  "2026-12-25": {
+    "gameNumber": 1502,
+    "date": "2026-12-25",
+    "apiDate": "25/12/2026",
+    "country": {
+      "id": 194,
+      "country": "Djibouti",
+      "continent": "AFRICA",
+      "hemisphere": "North Hemisphere",
+      "population": 1002197,
+      "avgTemperature": 28.38,
+      "surface": 23180,
+      "coordinates": "11.825138, 42.590275",
+      "density": 43.24,
+      "PIB": 3363.71,
+      "percentOfRenewableE": 27.92,
+      "co2Total": 420,
+      "coastlineLength": 314,
+      "maxAltitude": 2028,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d999762.1795393492!2d42.066920267963674!3d11.812775820201221!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1622d46734f9f601%3A0x1472bba7ef0f5b88!2sDjibouti!5e0!3m2!1sen!2ses!4v1647080751081!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-24T20:26:02.241Z"
   }
 }

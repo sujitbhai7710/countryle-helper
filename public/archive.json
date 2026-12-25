@@ -8028,5 +8028,28 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d999762.1795393492!2d42.066920267963674!3d11.812775820201221!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1622d46734f9f601%3A0x1472bba7ef0f5b88!2sDjibouti!5e0!3m2!1sen!2ses!4v1647080751081!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-12-24T20:26:02.241Z"
+  },
+  "2026-12-26": {
+    "gameNumber": 1503,
+    "date": "2026-12-26",
+    "apiDate": "26/12/2026",
+    "country": {
+      "id": 159,
+      "country": "Sao Tome and Principe",
+      "continent": "AFRICA",
+      "hemisphere": "North Hemisphere",
+      "population": 223364,
+      "avgTemperature": 23.2,
+      "surface": 960,
+      "coordinates": "1.0, 7.0",
+      "density": 232.67,
+      "PIB": 2449.33,
+      "percentOfRenewableE": 37.09,
+      "co2Total": 150,
+      "coastlineLength": 209,
+      "maxAltitude": 2024,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1021267.874121107!2d6.433027540127921!3d0.8986029143885573!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1070ecf90b9ad889%3A0x6251230c557630ea!2zU8OjbyBUb23DqSBhbmQgUHLDrW5jaXBl!5e0!3m2!1sen!2ses!4v1647080489829!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-25T20:22:03.952Z"
   }
 }

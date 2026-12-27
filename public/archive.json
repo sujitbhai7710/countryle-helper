@@ -8074,5 +8074,28 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1375058.1687174921!2d12.224807357118587!3d47.691013172003146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476d079b259d2a7f%3A0x1012d47bdde4c1af!2sAustria!5e0!3m2!1sen!2ses!4v1647079172851!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-12-26T19:15:03.389Z"
+  },
+  "2026-12-28": {
+    "gameNumber": 1505,
+    "date": "2026-12-28",
+    "apiDate": "28/12/2026",
+    "country": {
+      "id": 44,
+      "country": "South Korea",
+      "continent": "ASIA",
+      "hemisphere": "North Hemisphere",
+      "population": 51744876,
+      "avgTemperature": 11.4,
+      "surface": 100210,
+      "coordinates": "36.42098, 128.05297",
+      "density": 516.71,
+      "PIB": 31489.12,
+      "percentOfRenewableE": 3.36,
+      "co2Total": 610789.98,
+      "coastlineLength": 2413,
+      "maxAltitude": 1950,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3313735.828815473!2d125.63021738241716!3d35.798211241456215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356455ebcb11ba9b%3A0x91249b00ba88db4b!2sSouth%20Korea!5e0!3m2!1sen!2ses!4v1647079397553!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-27T19:22:44.437Z"
   }
 }

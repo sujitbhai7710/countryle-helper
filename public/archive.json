@@ -8120,5 +8120,28 @@
       "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6139263.794998224!2d60.08558283374456!3d41.29390738728788!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b20a5d676b1%3A0xca0a6dad7e841e20!2sUzbekistan!5e0!3m2!1sen!2ses!4v1647080714165!5m2!1sen!2ses"
     },
     "scrapedAt": "2026-12-29T00:01:22.619Z"
+  },
+  "2026-12-30": {
+    "gameNumber": 1507,
+    "date": "2026-12-30",
+    "apiDate": "30/12/2026",
+    "country": {
+      "id": 33,
+      "country": "Cape Verde",
+      "continent": "AFRICA",
+      "hemisphere": "North Hemisphere",
+      "population": 561901,
+      "avgTemperature": 23.23,
+      "surface": 4030,
+      "coordinates": "16.0, -24.0",
+      "density": 139.43,
+      "PIB": 3445.76,
+      "percentOfRenewableE": 22.19,
+      "co2Total": 650,
+      "coastlineLength": 965,
+      "maxAltitude": 2829,
+      "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1963454.0997771837!2d-25.10986690307658!3d16.020214392052896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9358f2159115131%3A0x6b1af236f918ea1f!2sCape%20Verde!5e0!3m2!1sen!2ses!4v1647079322079!5m2!1sen!2ses"
+    },
+    "scrapedAt": "2026-12-29T21:41:22.177Z"
   }
 }

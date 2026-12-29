@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-28",
-  "gameNumber": 1505,
-  "updated": "2026-12-27T19:22:44.448Z",
+  "date": "2026-12-29",
+  "gameNumber": 1506,
+  "updated": "2026-12-29T00:01:22.628Z",
   "country": {
-    "id": 44,
-    "country": "South Korea",
+    "id": 189,
+    "country": "Uzbekistan",
     "continent": "ASIA",
     "hemisphere": "North Hemisphere",
-    "population": 51744876,
-    "avgTemperature": 11.4,
-    "surface": 100210,
-    "coordinates": "36.42098, 128.05297",
-    "density": 516.71,
-    "PIB": 31489.12,
-    "percentOfRenewableE": 3.36,
-    "co2Total": 610789.98,
-    "coastlineLength": 2413,
-    "maxAltitude": 1950,
-    "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3313735.828815473!2d125.63021738241716!3d35.798211241456215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356455ebcb11ba9b%3A0x91249b00ba88db4b!2sSouth%20Korea!5e0!3m2!1sen!2ses!4v1647079397553!5m2!1sen!2ses"
+    "population": 34915100,
+    "avgTemperature": 13.34,
+    "surface": 440591,
+    "coordinates": "41.377491, 64.585262",
+    "density": 79.25,
+    "PIB": 1983.06,
+    "percentOfRenewableE": 1.57,
+    "co2Total": 116710,
+    "coastlineLength": 0,
+    "maxAltitude": 4643,
+    "mapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6139263.794998224!2d60.08558283374456!3d41.29390738728788!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b20a5d676b1%3A0xca0a6dad7e841e20!2sUzbekistan!5e0!3m2!1sen!2ses!4v1647080714165!5m2!1sen!2ses"
   }
 }
